@@ -1,3 +1,5 @@
+You can host via Cloudfont a DNS for speed, plus Amazon Certificate Manager to provide SSL. It's minor, but if you already did [the instructions to host directly via S3](https://github.com/s12chung/gostatic/wiki/Hosting-via-S3-Directly), there will be a security hole open for access through S3.
+
 First, open the Amazon Certificate Manager and request a public certificate. Use both `*.yourwebsite.com` and `yourwebsite.com` as domain names. Use DNS validation, which will tell you to create a `CNAME` record in your DNS with the given `name` and `value` (note that `name` is the full url host, your DNS may only need the subdomain of the `name` to specify the host).
 
 Create that `CNAME` record and wait until Amazon Certificate Manager validates.
