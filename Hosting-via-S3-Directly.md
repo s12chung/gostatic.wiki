@@ -2,7 +2,7 @@ You can host directly via S3 by making the bucket public. You will not have SSL 
 
 Your **S3 Bucket Name** must match the domain you're hosting on. Ie. if your website is, `www.stevenchung.ca`, your bucket name must be `www.stevenchung.ca`.
 
-In the AWS Management console, go to your S3 bucket. Then `Permissions > Bucket Policy` and set the following:
+In the AWS Management Console, go to your S3 bucket. Then `Permissions > Bucket Policy` and set the following:
 
 ```json
 {
