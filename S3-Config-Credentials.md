@@ -1,4 +1,4 @@
-Start by creating an Amazon S3 bucket with a bucket name, we’ll call `<S3_BUCKET>`. I recommend calling the bucket your domain name (`www.yourwebsite.com` or `yourwebsite.com` to match the domain you're hosting).
+In the AWS Management Console, go to the `S3` section and create a S3 bucket with a bucket name, we’ll call `<S3_BUCKET>`. I recommend calling the bucket your domain name (`www.yourwebsite.com` or `yourwebsite.com` to match the domain you're hosting).
 
 Then go to `Amazon IAM > Users`. Add a new User and give him `Programmatic Access` and give him the following policy:
 
