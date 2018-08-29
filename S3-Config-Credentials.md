@@ -24,4 +24,4 @@ Then go to `Amazon IAM > Users`. Add a new User and give him `Programmatic Acces
 }
 ```
 
-After, you'll receive a `Access Key ID` and `Secret Access Key` (you can’t retrieve the `Secret Access Key` later, so take care of them). Given your `<S3_BLUCKET>`, `Access Key ID` and `Secret Access Key`, you can proceed making changes within the gostatic code.
+After, you'll receive a `Access Key ID` and `Secret Access Key` (you can’t retrieve the `Secret Access Key` later, so take care of them). Given your `<S3_BLUCKET>`, `Access Key ID` and `Secret Access Key`, you can proceed making changes within the `gostatic` code.
