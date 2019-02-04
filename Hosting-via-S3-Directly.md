@@ -19,4 +19,4 @@ In the AWS Management Console, go to your S3 bucket. Then `Permissions > Bucket 
 }
 ```
 
-Then go to `Properties > Static Website Hosting` and set `index.html` and `404.html` as your Index and Error documents. On the same page, just below the `Static Website Hosting` heading, there should be the text, `Endpoint: <URL>`, use that URL to create a `CNAME` record in your DNS.
+Then go to `Properties > Static Website Hosting` and set `index.html` and `404.html` as your Index and Error documents. On the same page, just below the **Static Website Hosting** heading, there should be the text, `Endpoint: <URL>`, use that URL to create a `CNAME` record in your DNS.
